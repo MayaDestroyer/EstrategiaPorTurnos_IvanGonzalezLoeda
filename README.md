@@ -17,8 +17,7 @@ Cómo ejecutar:
 Estructura de carpetas: 
 
 	Assets/
-  	_Scenes/Battle.unity
+	_3DGameKit - Characters Pack/
+  	_Scenes/SampleScene
   	_Scripts/TurnSystem/, Movement/, UI/
-  	_Prefabs/Player.prefab, Markers/
-  	_Art/Placeholders/
-  	_UI/Canvas.prefab
+
